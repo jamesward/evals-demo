@@ -3,7 +3,7 @@ scalaVersion := "3.10.1"
 name := "evals-demo"
 
 libraryDependencies ++= Seq(
-  "com.jamesward" %% "zio-evals" % "0.3.0",
+  "com.jamesward" %% "zio-evals" % "0.4.0",
   "com.jamesward" % "skills" % "0.0.30",
 )
 
